@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentines</title>
+    <style>
+        body {
+            background: linear-gradient(to bottom, #ffe4e1, #ffccd5);
+            min-height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        
+        .petal {
+            position: absolute;
+            top: -10px;
+            color: #ff69b4;
+            font-size: 1em;
+            text-shadow: 0 0 5px #ff69b4;
+            animation: fall linear infinite;
+            z-index: 1;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(-10px) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(100vh) rotate(360deg);
+                opacity: 0.3;
+            }
+        }
+
+        
+        .petal:nth-child(1) { left: 10%; animation-duration: 10s; animation-delay: 0s; font-size: 0.8rem; }
+        .petal:nth-child(2) { left: 20%; animation-duration: 12s; animation-delay: 1s; font-size: 1.2rem; }
+        .petal:nth-child(3) { left: 30%; animation-duration: 8s; animation-delay: 2s; font-size: 0.6rem; }
+        .petal:nth-child(4) { left: 40%; animation-duration: 14s; animation-delay: 0.5s; font-size: 1rem; }
+        .petal:nth-child(5) { left: 50%; animation-duration: 9s; animation-delay: 1.5s; font-size: 0.9rem; }
+        .petal:nth-child(6) { left: 60%; animation-duration: 11s; animation-delay: 3s; font-size: 1.1rem; }
+        .petal:nth-child(7) { left: 70%; animation-duration: 7s; animation-delay: 0.8s; font-size: 0.7rem; }
+        .petal:nth-child(8) { left: 80%; animation-duration: 13s; animation-delay: 2.5s; font-size: 1rem; }
+        .petal:nth-child(9) { left: 90%; animation-duration: 10s; animation-delay: 1.2s; font-size: 0.85rem; }
+        .petal:nth-child(10) { left: 15%; animation-duration: 15s; animation-delay: 4s; font-size: 1.3rem; }
+        .petal:nth-child(11) { left: 35%; animation-duration: 9s; animation-delay: 3.5s; font-size: 0.75rem; }
+        .petal:nth-child(12) { left: 55%; animation-duration: 11s; animation-delay: 2.2s; font-size: 0.95rem; }
+        .petal:nth-child(13) { left: 75%; animation-duration: 8s; animation-delay: 1.8s; font-size: 1.15rem; }
+        .petal:nth-child(14) { left: 85%; animation-duration: 12s; animation-delay: 0.3s; font-size: 0.65rem; }
+        .petal:nth-child(15) { left: 5%; animation-duration: 10s; animation-delay: 2.8s; font-size: 1rem; }
+
+        
+        .heart {
+            animation: sway 3s ease-in-out infinite;
+        }
+
+        @keyframes sway {
+            0%, 100% { transform: rotate(-3deg); }
+            50% { transform: rotate(3deg); }
+        }
+
+   
+        .btn1 {
+            display: inline-block;
+            padding: 15px 30px;
+            background: linear-gradient(45deg, #ff69b4, #ffb6c1);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-family: Arial, sans-serif;
+            box-shadow: 0 4px 15px rgba(255, 105, 180, 0.4);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+            z-index: 10;
+            margin-top: 20px;
+        }
+
+        .btn1:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(255, 105, 180, 0.6);
+        }
+    </style>
+</head>
+
+<body>
+
+
+<div class="petal">✿</div>
+<div class="petal">❀</div>
+<div class="petal">✿</div>
+<div class="petal">❀</div>
+<div class="petal">✿</div>
+<div class="petal">❀</div>
+<div class="petal">✿</div>
+<div class="petal">❀</div>
+<div class="petal">✿</div>
+<div class="petal">❀</div>
+<div class="petal">✿</div>
+<div class="petal">❀</div>
+<div class="petal">✿</div>
+<div class="petal">❀</div>
+<div class="petal">✿</div>
+
+<div style="text-align: center; padding-top: 80px;">
+   
+    <svg class="heart" width="200" height="250" viewBox="0 0 100 125">
+        <path d="M50 90 L20 60 A 20 20 0 0 1 50 30 A 20 20 0 0 1 80 60 Z" fill="#ff69b4" stroke="#ff1744" stroke-width="2"/>
+    </svg>
+</div>
+
+<div style="text-align: center">
+     <a href="letter.html" class="btn1">Open Letter</a>
+</div>
+
+</body>
+</html>
